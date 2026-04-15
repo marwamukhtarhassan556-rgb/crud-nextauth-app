@@ -34,3 +34,52 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+
+# 📝 Next.js CRUD + Authentication + Data Fetching Demo
+
+A full-stack Next.js application demonstrating **CRUD operations**, **NextAuth authentication** (Google & GitHub providers), and **4 different data fetching strategies** (SSR, SSG, ISR, CSR).
+
+## 🚀 Features
+
+### 🔐 Authentication (Bonus)
+- ✅ Google OAuth login
+- ✅ GitHub OAuth login
+- ✅ Session management with NextAuth.js
+
+### 📝 CRUD Operations
+- ✅ Create posts
+- ✅ Read all posts
+- ✅ Update existing posts
+- ✅ Delete posts
+- ✅ Local storage for data persistence (no database needed)
+
+### 📡 Data Fetching Strategies
+| Strategy | Route | Description |
+|----------|-------|-------------|
+| **SSR** | `/ssr` | Server-Side Rendering - data fetched on each request |
+| **SSG** | `/ssg` | Static Site Generation - data fetched at build time |
+| **ISR** | `/isr` | Incremental Static Regeneration - revalidates every 60s |
+| **CSR** | `/csr` | Client-Side Rendering - data fetched after page loads |
+
+## 🛠️ Tech Stack
+- **Framework:** Next.js 14 (App Router)
+- **Authentication:** NextAuth.js
+- **Styling:** CSS Modules / Inline styles
+- **Data Source:** JSONPlaceholder API + Local Store
+
+## 📁 Project Structure
+
+
+## 🏃‍♂️ Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+
+# Open http://localhost:3000
+
